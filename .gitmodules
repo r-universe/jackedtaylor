@@ -5,3 +5,7 @@
 [submodule "LexOPS"]
 	path = LexOPS
 	url = https://github.com/jackedtaylor/lexops
+[submodule "lexopsdata"]
+	path = lexopsdata
+	url = https://github.com/JackEdTaylor/lexopsdata
+	registered = false
